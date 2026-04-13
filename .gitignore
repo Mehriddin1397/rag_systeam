@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Loyiha bazalari va sozlamalari
+chroma_db/
+.env
+
+# Huggingface kesh (modellar kompyuteringizni to'ldirib yubormasligi uchun)
+~/.cache/huggingface/
